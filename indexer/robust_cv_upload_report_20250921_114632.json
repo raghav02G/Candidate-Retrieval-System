@@ -1,0 +1,645 @@
+{
+  "summary": {
+    "folder_path": "D:\\cv_rag_system\\cv",
+    "timestamp": "2025-09-21T11:46:32.393241",
+    "processing_time_seconds": 189.22,
+    "total_files_found": 29,
+    "total_attempted": 29,
+    "successful": 19,
+    "failed": 10,
+    "skipped": 0,
+    "success_rate": 65.5,
+    "avg_quality_score": 0.82
+  },
+  "folder_analysis": {
+    "folder_path": "D:\\cv_rag_system\\cv",
+    "total_files": 29,
+    "cv_files": [
+      {
+        "name": "Amit_Khanna_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Amit_Khanna_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "Ankita_Das_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Ankita_Das_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "Arjun_Mehta_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Arjun_Mehta_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "ATS office manager cover letter.docx",
+        "path": "D:\\cv_rag_system\\cv\\ATS office manager cover letter.docx",
+        "extension": ".docx",
+        "size_mb": 0.03
+      },
+      {
+        "name": "Attorney resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Attorney resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.05
+      },
+      {
+        "name": "Basic sales resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Basic sales resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.02
+      },
+      {
+        "name": "Classic UIUX designer resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Classic UIUX designer resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.1
+      },
+      {
+        "name": "Color block resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Color block resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.12
+      },
+      {
+        "name": "Color block UIUX designer resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Color block UIUX designer resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.06
+      },
+      {
+        "name": "Deepa_Iyer_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Deepa_Iyer_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "IT_CV_Samples.docx",
+        "path": "D:\\cv_rag_system\\cv\\IT_CV_Samples.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "IT_CV_Samples_With_Projects.docx",
+        "path": "D:\\cv_rag_system\\cv\\IT_CV_Samples_With_Projects.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "Modern bold sales resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Modern bold sales resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.05
+      },
+      {
+        "name": "Modern hospitality resume (1).docx",
+        "path": "D:\\cv_rag_system\\cv\\Modern hospitality resume (1).docx",
+        "extension": ".docx",
+        "size_mb": 0.05
+      },
+      {
+        "name": "Modern nursing cover letter.docx",
+        "path": "D:\\cv_rag_system\\cv\\Modern nursing cover letter.docx",
+        "extension": ".docx",
+        "size_mb": 0.09
+      },
+      {
+        "name": "Modern web developer resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Modern web developer resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.05
+      },
+      {
+        "name": "Neha_Gupta_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Neha_Gupta_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "Playful business resume (1).docx",
+        "path": "D:\\cv_rag_system\\cv\\Playful business resume (1).docx",
+        "extension": ".docx",
+        "size_mb": 0.44
+      },
+      {
+        "name": "Playful business resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Playful business resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.44
+      },
+      {
+        "name": "Priya_Nair_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Priya_Nair_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "Project management resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Project management resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.06
+      },
+      {
+        "name": "Rahul_Sharma_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Rahul_Sharma_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "Rohit_Verma_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Rohit_Verma_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "Simple UIUX designer resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Simple UIUX designer resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.03
+      },
+      {
+        "name": "Sneha_Reddy_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Sneha_Reddy_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      },
+      {
+        "name": "Social media marketing resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Social media marketing resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.05
+      },
+      {
+        "name": "Stylish teaching cover letter.docx",
+        "path": "D:\\cv_rag_system\\cv\\Stylish teaching cover letter.docx",
+        "extension": ".docx",
+        "size_mb": 2.98
+      },
+      {
+        "name": "Swiss design resume.docx",
+        "path": "D:\\cv_rag_system\\cv\\Swiss design resume.docx",
+        "extension": ".docx",
+        "size_mb": 0.06
+      },
+      {
+        "name": "Vikram_Singh_CV.docx",
+        "path": "D:\\cv_rag_system\\cv\\Vikram_Singh_CV.docx",
+        "extension": ".docx",
+        "size_mb": 0.04
+      }
+    ],
+    "by_extension": {
+      ".docx": 29
+    },
+    "by_size": {
+      "small": 24,
+      "medium": 4,
+      "large": 1,
+      "too_large": 0
+    },
+    "issues": []
+  },
+  "failure_analysis": {
+    "by_reason": {},
+    "by_extraction_method": {
+      "Unknown": 29
+    },
+    "common_issues": []
+  },
+  "results": {
+    "successful": [
+      {
+        "file": "D:\\cv_rag_system\\cv\\Amit_Khanna_CV.docx",
+        "filename": "Amit_Khanna_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Ankita_Das_CV.docx",
+        "filename": "Ankita_Das_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Arjun_Mehta_CV.docx",
+        "filename": "Arjun_Mehta_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Attorney resume.docx",
+        "filename": "Attorney resume.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.9,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Classic UIUX designer resume.docx",
+        "filename": "Classic UIUX designer resume.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Deepa_Iyer_CV.docx",
+        "filename": "Deepa_Iyer_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Modern bold sales resume.docx",
+        "filename": "Modern bold sales resume.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Modern hospitality resume (1).docx",
+        "filename": "Modern hospitality resume (1).docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.9,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Modern nursing cover letter.docx",
+        "filename": "Modern nursing cover letter.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.6,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Neha_Gupta_CV.docx",
+        "filename": "Neha_Gupta_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Playful business resume.docx",
+        "filename": "Playful business resume.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.9,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Priya_Nair_CV.docx",
+        "filename": "Priya_Nair_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Project management resume.docx",
+        "filename": "Project management resume.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.9,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Rahul_Sharma_CV.docx",
+        "filename": "Rahul_Sharma_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Rohit_Verma_CV.docx",
+        "filename": "Rohit_Verma_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Simple UIUX designer resume.docx",
+        "filename": "Simple UIUX designer resume.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.9,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Sneha_Reddy_CV.docx",
+        "filename": "Sneha_Reddy_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Social media marketing resume.docx",
+        "filename": "Social media marketing resume.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.9,
+        "method": "Unknown"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Vikram_Singh_CV.docx",
+        "filename": "Vikram_Singh_CV.docx",
+        "candidate_name": "Unknown",
+        "quality_score": 0.8,
+        "method": "Unknown"
+      }
+    ],
+    "failed": [
+      {
+        "file": "D:\\cv_rag_system\\cv\\ATS office manager cover letter.docx",
+        "filename": "ATS office manager cover letter.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"Chanchal Sharma\",\\n  \"email\": \"chanchals@example.com\",\\n  \"phone\": \"(718) 555\u20130100\",\\n  \"location\": \"Metropolis, ST\",\\n  \"summary\": \"Office manager with experience in managing office operations, coordinating schedules, and overseeing administrative tasks. Skilled in organization, communication, multitasking, and working under pressure.\",\\n  \"years_experience\": 0,\\n  \"skills\": [\"office management\", \"organization\", \"communication\", \"scheduling\", \"administrative support\", \"multitasking\"],\\n  \"projects\": [],\\n  \"companies\": [],\\n  \"certifications\": [],\\n  \"education\": \"\"\\n}\\n```'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Basic sales resume.docx",
+        "filename": "Basic sales resume.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'I can extract the structured candidate data from this r\u00e9sum\u00e9, but several required fields are still placeholder text (e.g., \u201cDescribe your responsibilities\u2026\u201d, \u201cList one of your strengths\u201d, \u201c20XX \u2013 20XX\u201d).  \\nPlease provide the real values for:\\n\\n- Exact tenure at each role (years only is fine)  \\n- Concrete achievements/responsibilities for each position  \\n- Actual technical skills (instead of \u201cList one of your strengths\u201d)  \\n- Any projects, certifications, or activities you want included  \\n\\nOnce you supply those details I\u2019ll return the fully-populated CandidateData object.'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Color block resume.docx",
+        "filename": "Color block resume.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"IAN HANSSON\",\\n  \"skills\": [\\n    \"Design software\",\\n    \"Typography\",\\n    \"UI/UX design\",\\n    \"Print design\",\\n    \"Project management\",\\n    \"Creative problem solving\",\\n    \"Communication skills\"\\n  ],\\n  \"projects\": [],\\n  \"years_experience\": 0,\\n  \"companies\": [\\n    {\\n      \"name\": \"Adatum Corporation\",\\n      \"tenure\": 0,\\n      \"role\": \"Graphic Designer / UI/UX Engineer / Developer\"\\n    },\\n    {\\n      \"name\": \"Proseware, Inc.\",\\n      \"tenure\": 0,\\n      \"role\": \"Graphic Designer\"\\n    },\\n    {\\n      \"name\": \"Relecloud\",\\n      \"tenure\": 0,\\n      \"role\": \"Design Intern\"\\n    }\\n  ],\\n  \"certifications\": [],\\n  \"education\": \"Master of Fine Arts, Graphic Design\",\\n  \"location\": \"\",\\n  \"email\": \"hansson@example.com\",\\n  \"phone\": \"816-555-0146\",\\n  \"summary\": \"Enthusiastic and creative graphic designer with a passion for translating ideas into visually compelling designs. With experience in both print and digital mediums, I thrive on bringing concepts to life through innovative and impactful designs.\"\\n}\\n```'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Color block UIUX designer resume.docx",
+        "filename": "Color block UIUX designer resume.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"Jordan Mitchell\",\\n  \"skills\": [\\n    \"UI/UX design\",\\n    \"User research\",\\n    \"Usability testing\",\\n    \"Project management\",\\n    \"Wireframing\",\\n    \"Prototyping\",\\n    \"High-fidelity mockups\",\\n    \"E-commerce design\",\\n    \"Mobile app design\",\\n    \"User personas\",\\n    \"User flows\"\\n  ],\\n  \"projects\": [\\n    \"Led the redesign of Proseware\\'s e-commerce platform, resulting in a 25% increase in sales\",\\n    \"Designed user flows, wireframes, and prototypes for an award-winning mobile app at Relecloud\"\\n  ],\\n  \"years_experience\": 5,\\n  \"companies\": [\\n    {\\n      \"name\": \"Proseware, Inc.\",\\n      \"tenure\": 2,\\n      \"role\": \"Senior UI/UX Designer\"\\n    },\\n    {\\n      \"name\": \"Proseware, Inc.\",\\n      \"tenure\": 1,\\n      \"role\": \"UI/UX Designer\"\\n    },\\n    {\\n      \"name\": \"Relecloud\",\\n      \"tenure\": 1,\\n      \"role\": \"UI/UX Designer\"\\n    }\\n  ],\\n  \"certifications\": [],\\n  \"education\": \"BFA, Graphic Design\",\\n  \"location\": \"New York City, NY\",\\n  \"email\": \"jordan@example.com\",\\n  \"phone\": \"(212) 555-0155\",\\n  \"summary\": \"Passionate UI/UX Designer with 5+ years of experience creating visually stunning and intuitive digital experiences. Proven track record of leading redesigns that drive measurable business results, including a 25% sales increase for an e-commerce platform. Expertise in user research, usability testing, and end-to-end design from wireframes to high-fidelity mockups. Adept at mentoring junior designers and collaborating with cross-functional teams to deliver award-winning mobile and web solutions.\"\\n}\\n```'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\IT_CV_Samples.docx",
+        "filename": "IT_CV_Samples.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'Below are the ten candidate profiles, each extracted and normalized from the free-text r\u00e9sum\u00e9s you supplied.  \\n(The data is ready for direct ingestion into any ATS, database, or downstream matching engine.)\\n\\n1. Rahul Sharma \u2013 Senior Database Administrator  \\n2. Priya Nair \u2013 Cloud Engineer  \\n3. Arjun Mehta \u2013 DevOps Engineer  \\n4. Sneha Reddy \u2013 Cybersecurity Analyst  \\n5. Rohit Verma \u2013 Full-Stack Developer  \\n6. Ankita Das \u2013 Data Analyst  \\n7. Vikram Singh \u2013 Software Engineer  \\n8. Deepa Iyer \u2013 System Administrator  \\n9. Neha Gupta \u2013 AI/ML Engineer  \\n10. Amit Khanna \u2013 IT Project Manager'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\IT_CV_Samples_With_Projects.docx",
+        "filename": "IT_CV_Samples_With_Projects.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'Below are the 10 candidate profiles extracted from the text you supplied.  \\n(Contact details such as email, phone and location were not present in the source, so those fields are left empty.)\\n\\n```json\\n[\\n  {\\n    \"name\": \"Rahul Sharma\",\\n    \"skills\": [\"Oracle\", \"MySQL\", \"PostgreSQL\", \"Cassandra\", \"Elasticsearch\", \"Azure SQL\", \"AWS RDS\", \"Python\", \"Shell\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 7,\\n    \"companies\": [{\"name\": \"TCS\", \"tenure\": 3, \"role\": \"Senior Database Administrator\"}, {\"name\": \"Infosys\", \"tenure\": 4, \"role\": \"Database Administrator\"}],\\n    \"certifications\": [\"Azure Database Administrator Associate\", \"AWS Solutions Architect Associate\", \"Oracle 12c OCP\"],\\n    \"education\": \"MCA \u2013 Master of Computer Applications, Bangalore University, 2015\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"IT Professional with 7+ years of experience in Database Administration, Cloud Solutions, and Application Support. Strong expertise in Azure, AWS, SQL/NoSQL.\"\\n  },\\n  {\\n    \"name\": \"Priya Nair\",\\n    \"skills\": [\"Azure\", \"AWS\", \"Terraform\", \"Docker\", \"Kubernetes\", \"Linux\", \"CI/CD\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 5,\\n    \"companies\": [{\"name\": \"Wipro\", \"tenure\": 4, \"role\": \"Cloud Engineer\"}, {\"name\": \"Tech Mahindra\", \"tenure\": 2, \"role\": \"Associate Cloud Engineer\"}],\\n    \"certifications\": [\"AWS SysOps Administrator\", \"Microsoft Azure Solutions Architect\"],\\n    \"education\": \"B.Tech \u2013 Computer Science, Anna University, 2017\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Cloud Engineer with 5 years of experience in designing and implementing cloud solutions on Azure and AWS.\"\\n  },\\n  {\\n    \"name\": \"Arjun Mehta\",\\n    \"skills\": [\"Git\", \"Jenkins\", \"Docker\", \"Kubernetes\", \"Helm\", \"Terraform\", \"Azure DevOps\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 6,\\n    \"companies\": [{\"name\": \"Cognizant\", \"tenure\": 5, \"role\": \"DevOps Engineer\"}, {\"name\": \"HCL\", \"tenure\": 3, \"role\": \"Build & Release Engineer\"}],\\n    \"certifications\": [\"Docker Certified Associate\", \"CKA \u2013 Certified Kubernetes Administrator\"],\\n    \"education\": \"B.E. \u2013 Information Technology, VTU, 2015\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"DevOps Engineer with 6+ years of experience in automation, CI/CD pipelines, and cloud-native deployments.\"\\n  },\\n  {\\n    \"name\": \"Sneha Reddy\",\\n    \"skills\": [\"SIEM\", \"Splunk\", \"QRadar\", \"Firewalls\", \"Threat Hunting\", \"Incident Response\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 4,\\n    \"companies\": [{\"name\": \"Capgemini\", \"tenure\": 3, \"role\": \"Cybersecurity Analyst\"}, {\"name\": \"Infosys\", \"tenure\": 2, \"role\": \"Associate Security Analyst\"}],\\n    \"certifications\": [\"CompTIA Security+\", \"CEH \u2013 Certified Ethical Hacker\"],\\n    \"education\": \"B.Tech \u2013 Cybersecurity, Osmania University, 2018\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Cybersecurity Analyst with 4 years of experience in SOC operations, SIEM, and incident response.\"\\n  },\\n  {\\n    \"name\": \"Rohit Verma\",\\n    \"skills\": [\"Java\", \"Spring Boot\", \"React\", \"Angular\", \"REST APIs\", \"MySQL\", \"MongoDB\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 5,\\n    \"companies\": [{\"name\": \"Mindtree\", \"tenure\": 4, \"role\": \"Full Stack Developer\"}, {\"name\": \"Accenture\", \"tenure\": 2, \"role\": \"Software Engineer\"}],\\n    \"certifications\": [\"Oracle Certified Java Programmer\", \"AWS Developer Associate\"],\\n    \"education\": \"B.Tech \u2013 Computer Science, JNTU Hyderabad, 2017\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Full Stack Developer with 5 years of experience in building scalable web applications using Java, Spring Boot, Angular, and React.\"\\n  },\\n  {\\n    \"name\": \"Ankita Das\",\\n    \"skills\": [\"SQL\", \"Power BI\", \"Python\", \"Excel\", \"Alteryx\", \"ETL\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 3,\\n    \"companies\": [{\"name\": \"TCS\", \"tenure\": 2, \"role\": \"Data Analyst\"}, {\"name\": \"Infosys\", \"tenure\": 2, \"role\": \"Associate Data Analyst\"}],\\n    \"certifications\": [\"Microsoft Power BI Data Analyst Associate\"],\\n    \"education\": \"B.Sc. Statistics, Calcutta University, 2019\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Data Analyst with 3 years of experience in SQL, Power BI, and Python for data visualization and insights.\"\\n  },\\n  {\\n    \"name\": \"Vikram Singh\",\\n    \"skills\": [\"Python\", \"Django\", \"Flask\", \"REST APIs\", \"PostgreSQL\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 2,\\n    \"companies\": [{\"name\": \"Infosys\", \"tenure\": 1, \"role\": \"Software Engineer\"}, {\"name\": \"Wipro\", \"tenure\": 1, \"role\": \"Trainee Engineer\"}],\\n    \"certifications\": [\"Python Developer Certification\"],\\n    \"education\": \"B.Tech \u2013 Computer Science, SRM University, 2022\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Software Engineer with 2 years of experience in Python, Django, and REST APIs.\"\\n  },\\n  {\\n    \"name\": \"Deepa Iyer\",\\n    \"skills\": [\"Linux\", \"Windows Server\", \"VMware\", \"Active Directory\", \"Shell Scripting\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 8,\\n    \"companies\": [{\"name\": \"IBM\", \"tenure\": 5, \"role\": \"System Administrator\"}, {\"name\": \"HCL\", \"tenure\": 4, \"role\": \"IT Support Engineer\"}],\\n    \"certifications\": [\"Red Hat Certified Engineer (RHCE)\", \"Microsoft Certified: Windows Server\"],\\n    \"education\": \"B.Sc. Computer Science, Delhi University, 2014\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"System Administrator with 8 years of experience in Linux, Windows Server, and VMware environments.\"\\n  },\\n  {\\n    \"name\": \"Neha Gupta\",\\n    \"skills\": [\"Python\", \"TensorFlow\", \"Keras\", \"NLP\", \"Scikit-learn\", \"Pandas\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 4,\\n    \"companies\": [{\"name\": \"Accenture\", \"tenure\": 3, \"role\": \"AI Engineer\"}, {\"name\": \"Tech Mahindra\", \"tenure\": 2, \"role\": \"ML Engineer\"}],\\n    \"certifications\": [\"TensorFlow Developer Certificate\", \"AWS Machine Learning Specialty\"],\\n    \"education\": \"M.Tech \u2013 Artificial Intelligence, IIT Hyderabad, 2019\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"AI/ML Engineer with 4 years of experience in NLP, deep learning, and predictive modeling.\"\\n  },\\n  {\\n    \"name\": \"Amit Khanna\",\\n    \"skills\": [\"Project Management\", \"Agile\", \"Scrum\", \"ITIL\", \"Risk Management\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 11,\\n    \"companies\": [{\"name\": \"Capgemini\", \"tenure\": 7, \"role\": \"IT Project Manager\"}, {\"name\": \"Infosys\", \"tenure\": 3, \"role\": \"Associate Project Manager\"}, {\"name\": \"Wipro\", \"tenure\": 4, \"role\": \"Senior Software Engineer\"}],\\n    \"certifications\": [\"PMP \u2013 Project Management Professional\", \"ITIL Foundation\"],\\n    \"education\": \"MBA \u2013 Information Systems, IIM Bangalore, 2010\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"IT Project Manager with 11 years of experience in managing enterprise IT projects, Agile delivery, and stakeholder management.\"\\n  }\\n]\\n```'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Modern web developer resume.docx",
+        "filename": "Modern web developer resume.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"Graham Barnes\",\\n  \"skills\": [\\n    \"HTML\",\\n    \"CSS\",\\n    \"JavaScript\",\\n    \"Responsive Web Design\",\\n    \"SEO\",\\n    \"CMS\",\\n    \"Full-stack Development\",\\n    \"Front-end Development\",\\n    \"Web Performance Optimization\",\\n    \"Cross-functional Collaboration\"\\n  ],\\n  \"projects\": [\\n    \"Developed and maintained responsive, user-friendly, and visually appealing websites\",\\n    \"Designed and implemented custom CMS solutions to meet clients\\' unique requirements\"\\n  ],\\n  \"years_experience\": 4,\\n  \"companies\": [\\n    {\\n      \"name\": \"Proseware, Inc.\",\\n      \"tenure\": 2,\\n      \"role\": \"Front-end web developer\"\\n    },\\n    {\\n      \"name\": \"Adantum Corporation\",\\n      \"tenure\": 2,\\n      \"role\": \"Full-stack web developer\"\\n    }\\n  ],\\n  \"certifications\": [],\\n  \"education\": \"BS in Computer Science\",\\n  \"location\": \"Denver, CO\",\\n  \"email\": \"Graham@EXAMPLE.COM\",\\n  \"phone\": \"303.555.0123\",\\n  \"summary\": \"Front-end and Full-stack Web Developer with 4 years of experience building responsive, user-friendly, and visually appealing websites and scalable web applications. Proven ability to collaborate with cross-functional teams, optimize performance, and deliver custom CMS solutions that increase efficiency and engagement.\"\\n}\\n```'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Playful business resume (1).docx",
+        "filename": "Playful business resume (1).docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"Dian Nugraha\",\\n  \"skills\": [\\n    \"office management\",\\n    \"administrative support\",\\n    \"policy development\",\\n    \"cost reduction\",\\n    \"team supervision\",\\n    \"business correspondence\",\\n    \"presentation delivery\",\\n    \"performance management\"\\n  ],\\n  \"projects\": [\\n    \"Developed and implemented office policies and procedures to improve office efficiency and reduce costs\"\\n  ],\\n  \"years_experience\": 5,\\n  \"companies\": [\\n    {\\n      \"name\": \"Northwind Traders\",\\n      \"tenure\": 1,\\n      \"role\": \"Office Manager\"\\n    },\\n    {\\n      \"name\": \"Wide World Importers\",\\n      \"tenure\": 10,\\n      \"role\": \"Administrative Assistant\"\\n    },\\n    {\\n      \"name\": \"Olson Harris, Ltd.\",\\n      \"tenure\": 11,\\n      \"role\": \"Office Intern\"\\n    }\\n  ],\\n  \"certifications\": [],\\n  \"education\": \"Bachelor of Science in Business Administration, Bellows College, Berkeley, CA\",\\n  \"location\": \"Berkeley, CA\",\\n  \"email\": \"dian@example.com\",\\n  \"phone\": \"808.555.0118\",\\n  \"summary\": \"Office Manager with 5 years of experience in managing administrative tasks, seeking a challenging position to leverage organizational, communication, and leadership skills to streamline office operations and support business growth.\"\\n}\\n```'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Stylish teaching cover letter.docx",
+        "filename": "Stylish teaching cover letter.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'I can see this is a cover letter for an Elementary School Teacher position, but I need the actual CV/resume content to extract the structured candidate information. The letter mentions that Tonnie Thomsen is an \"experienced educator\" but doesn\\'t provide specific details about:\\n\\n- Years of experience\\n- Educational background\\n- Specific teaching skills\\n- Previous teaching positions\\n- Certifications\\n- Projects or achievements\\n\\nCould you please provide Tonnie Thomsen\\'s CV or resume so I can extract the structured candidate information?'}}"
+      },
+      {
+        "file": "D:\\cv_rag_system\\cv\\Swiss design resume.docx",
+        "filename": "Swiss design resume.docx",
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'I\u2019ll extract the structured data from the r\u00e9sum\u00e9 you provided.  \\n(Wherever the template shows \u201c20XX\u201d I have left the year as-is; simply replace with the correct digits when you know them.)\\n\\n```json\\n{\\n  \"name\": \"Chanchal Sharma\",\\n  \"email\": \"chanchals@example.com\",\\n  \"phone\": \"(718) 555-0100\",\\n  \"location\": \"City, State 98052\",\\n  \"summary\": \"Detail-oriented Office Manager with 5+ years\u2019 experience streamlining daily operations, coordinating cross-functional teams, and implementing process improvements that cut costs and boost efficiency. Seeking to leverage proven project-management, data-analysis, and communication skills to keep the office running smoothly and support company growth.\",\\n  \"years_experience\": 5,\\n  \"education\": \"A.S. H.R. Management \u2013 Glennwood University\",\\n  \"skills\": [\\n    \"Data analysis\",\\n    \"Project management\",\\n    \"Communication\",\\n    \"Organization\",\\n    \"Problem solving\"\\n  ],\\n  \"companies\": [\\n    {\\n      \"name\": \"The Phone Company\",\\n      \"role\": \"Office Manager\",\\n      \"tenure\": 3\\n    },\\n    {\\n      \"name\": \"Nod Publishing\",\\n      \"role\": \"Office Manager\",\\n      \"tenure\": 1\\n    },\\n    {\\n      \"name\": \"Southridge Video\",\\n      \"role\": \"Office Manager\",\\n      \"tenure\": 1\\n    }\\n  ],\\n  \"projects\": [\\n    \"Reorganized supply-chain workflow, reducing monthly office-supply spend by 18%.\",\\n    \"Led migration to cloud-based filing system; cut document-retrieval time 40%.\",\\n    \"Coordinated quarterly all-hands meetings for 150+ employees, managing vendor contracts and logistics under budget.\",\\n    \"Implemented new expense-reporting procedure that shortened approval cycle from 5 days to 2.\",\\n    \"Developed Excel dashboard to track key office KPIs, enabling data-driven decisions.\"\\n  ],\\n  \"certifications\": []\\n}\\n```'}}"
+      }
+    ],
+    "skipped": [],
+    "metadata": [
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Amit_Khanna_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1286,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Ankita_Das_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1054,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Arjun_Mehta_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1289,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\ATS office manager cover letter.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 959,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"Chanchal Sharma\",\\n  \"email\": \"chanchals@example.com\",\\n  \"phone\": \"(718) 555\u20130100\",\\n  \"location\": \"Metropolis, ST\",\\n  \"summary\": \"Office manager with experience in managing office operations, coordinating schedules, and overseeing administrative tasks. Skilled in organization, communication, multitasking, and working under pressure.\",\\n  \"years_experience\": 0,\\n  \"skills\": [\"office management\", \"organization\", \"communication\", \"scheduling\", \"administrative support\", \"multitasking\"],\\n  \"projects\": [],\\n  \"companies\": [],\\n  \"certifications\": [],\\n  \"education\": \"\"\\n}\\n```'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Attorney resume.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 2183,
+        "parsed": true,
+        "quality_score": 0.9,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Basic sales resume.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 1609,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'I can extract the structured candidate data from this r\u00e9sum\u00e9, but several required fields are still placeholder text (e.g., \u201cDescribe your responsibilities\u2026\u201d, \u201cList one of your strengths\u201d, \u201c20XX \u2013 20XX\u201d).  \\nPlease provide the real values for:\\n\\n- Exact tenure at each role (years only is fine)  \\n- Concrete achievements/responsibilities for each position  \\n- Actual technical skills (instead of \u201cList one of your strengths\u201d)  \\n- Any projects, certifications, or activities you want included  \\n\\nOnce you supply those details I\u2019ll return the fully-populated CandidateData object.'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Classic UIUX designer resume.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1535,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Color block resume.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 1445,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"IAN HANSSON\",\\n  \"skills\": [\\n    \"Design software\",\\n    \"Typography\",\\n    \"UI/UX design\",\\n    \"Print design\",\\n    \"Project management\",\\n    \"Creative problem solving\",\\n    \"Communication skills\"\\n  ],\\n  \"projects\": [],\\n  \"years_experience\": 0,\\n  \"companies\": [\\n    {\\n      \"name\": \"Adatum Corporation\",\\n      \"tenure\": 0,\\n      \"role\": \"Graphic Designer / UI/UX Engineer / Developer\"\\n    },\\n    {\\n      \"name\": \"Proseware, Inc.\",\\n      \"tenure\": 0,\\n      \"role\": \"Graphic Designer\"\\n    },\\n    {\\n      \"name\": \"Relecloud\",\\n      \"tenure\": 0,\\n      \"role\": \"Design Intern\"\\n    }\\n  ],\\n  \"certifications\": [],\\n  \"education\": \"Master of Fine Arts, Graphic Design\",\\n  \"location\": \"\",\\n  \"email\": \"hansson@example.com\",\\n  \"phone\": \"816-555-0146\",\\n  \"summary\": \"Enthusiastic and creative graphic designer with a passion for translating ideas into visually compelling designs. With experience in both print and digital mediums, I thrive on bringing concepts to life through innovative and impactful designs.\"\\n}\\n```'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Color block UIUX designer resume.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 1836,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"Jordan Mitchell\",\\n  \"skills\": [\\n    \"UI/UX design\",\\n    \"User research\",\\n    \"Usability testing\",\\n    \"Project management\",\\n    \"Wireframing\",\\n    \"Prototyping\",\\n    \"High-fidelity mockups\",\\n    \"E-commerce design\",\\n    \"Mobile app design\",\\n    \"User personas\",\\n    \"User flows\"\\n  ],\\n  \"projects\": [\\n    \"Led the redesign of Proseware\\'s e-commerce platform, resulting in a 25% increase in sales\",\\n    \"Designed user flows, wireframes, and prototypes for an award-winning mobile app at Relecloud\"\\n  ],\\n  \"years_experience\": 5,\\n  \"companies\": [\\n    {\\n      \"name\": \"Proseware, Inc.\",\\n      \"tenure\": 2,\\n      \"role\": \"Senior UI/UX Designer\"\\n    },\\n    {\\n      \"name\": \"Proseware, Inc.\",\\n      \"tenure\": 1,\\n      \"role\": \"UI/UX Designer\"\\n    },\\n    {\\n      \"name\": \"Relecloud\",\\n      \"tenure\": 1,\\n      \"role\": \"UI/UX Designer\"\\n    }\\n  ],\\n  \"certifications\": [],\\n  \"education\": \"BFA, Graphic Design\",\\n  \"location\": \"New York City, NY\",\\n  \"email\": \"jordan@example.com\",\\n  \"phone\": \"(212) 555-0155\",\\n  \"summary\": \"Passionate UI/UX Designer with 5+ years of experience creating visually stunning and intuitive digital experiences. Proven track record of leading redesigns that drive measurable business results, including a 25% sales increase for an e-commerce platform. Expertise in user research, usability testing, and end-to-end design from wireframes to high-fidelity mockups. Adept at mentoring junior designers and collaborating with cross-functional teams to deliver award-winning mobile and web solutions.\"\\n}\\n```'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Deepa_Iyer_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1152,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\IT_CV_Samples.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 7293,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'Below are the ten candidate profiles, each extracted and normalized from the free-text r\u00e9sum\u00e9s you supplied.  \\n(The data is ready for direct ingestion into any ATS, database, or downstream matching engine.)\\n\\n1. Rahul Sharma \u2013 Senior Database Administrator  \\n2. Priya Nair \u2013 Cloud Engineer  \\n3. Arjun Mehta \u2013 DevOps Engineer  \\n4. Sneha Reddy \u2013 Cybersecurity Analyst  \\n5. Rohit Verma \u2013 Full-Stack Developer  \\n6. Ankita Das \u2013 Data Analyst  \\n7. Vikram Singh \u2013 Software Engineer  \\n8. Deepa Iyer \u2013 System Administrator  \\n9. Neha Gupta \u2013 AI/ML Engineer  \\n10. Amit Khanna \u2013 IT Project Manager'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\IT_CV_Samples_With_Projects.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 9867,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'Below are the 10 candidate profiles extracted from the text you supplied.  \\n(Contact details such as email, phone and location were not present in the source, so those fields are left empty.)\\n\\n```json\\n[\\n  {\\n    \"name\": \"Rahul Sharma\",\\n    \"skills\": [\"Oracle\", \"MySQL\", \"PostgreSQL\", \"Cassandra\", \"Elasticsearch\", \"Azure SQL\", \"AWS RDS\", \"Python\", \"Shell\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 7,\\n    \"companies\": [{\"name\": \"TCS\", \"tenure\": 3, \"role\": \"Senior Database Administrator\"}, {\"name\": \"Infosys\", \"tenure\": 4, \"role\": \"Database Administrator\"}],\\n    \"certifications\": [\"Azure Database Administrator Associate\", \"AWS Solutions Architect Associate\", \"Oracle 12c OCP\"],\\n    \"education\": \"MCA \u2013 Master of Computer Applications, Bangalore University, 2015\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"IT Professional with 7+ years of experience in Database Administration, Cloud Solutions, and Application Support. Strong expertise in Azure, AWS, SQL/NoSQL.\"\\n  },\\n  {\\n    \"name\": \"Priya Nair\",\\n    \"skills\": [\"Azure\", \"AWS\", \"Terraform\", \"Docker\", \"Kubernetes\", \"Linux\", \"CI/CD\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 5,\\n    \"companies\": [{\"name\": \"Wipro\", \"tenure\": 4, \"role\": \"Cloud Engineer\"}, {\"name\": \"Tech Mahindra\", \"tenure\": 2, \"role\": \"Associate Cloud Engineer\"}],\\n    \"certifications\": [\"AWS SysOps Administrator\", \"Microsoft Azure Solutions Architect\"],\\n    \"education\": \"B.Tech \u2013 Computer Science, Anna University, 2017\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Cloud Engineer with 5 years of experience in designing and implementing cloud solutions on Azure and AWS.\"\\n  },\\n  {\\n    \"name\": \"Arjun Mehta\",\\n    \"skills\": [\"Git\", \"Jenkins\", \"Docker\", \"Kubernetes\", \"Helm\", \"Terraform\", \"Azure DevOps\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 6,\\n    \"companies\": [{\"name\": \"Cognizant\", \"tenure\": 5, \"role\": \"DevOps Engineer\"}, {\"name\": \"HCL\", \"tenure\": 3, \"role\": \"Build & Release Engineer\"}],\\n    \"certifications\": [\"Docker Certified Associate\", \"CKA \u2013 Certified Kubernetes Administrator\"],\\n    \"education\": \"B.E. \u2013 Information Technology, VTU, 2015\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"DevOps Engineer with 6+ years of experience in automation, CI/CD pipelines, and cloud-native deployments.\"\\n  },\\n  {\\n    \"name\": \"Sneha Reddy\",\\n    \"skills\": [\"SIEM\", \"Splunk\", \"QRadar\", \"Firewalls\", \"Threat Hunting\", \"Incident Response\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 4,\\n    \"companies\": [{\"name\": \"Capgemini\", \"tenure\": 3, \"role\": \"Cybersecurity Analyst\"}, {\"name\": \"Infosys\", \"tenure\": 2, \"role\": \"Associate Security Analyst\"}],\\n    \"certifications\": [\"CompTIA Security+\", \"CEH \u2013 Certified Ethical Hacker\"],\\n    \"education\": \"B.Tech \u2013 Cybersecurity, Osmania University, 2018\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Cybersecurity Analyst with 4 years of experience in SOC operations, SIEM, and incident response.\"\\n  },\\n  {\\n    \"name\": \"Rohit Verma\",\\n    \"skills\": [\"Java\", \"Spring Boot\", \"React\", \"Angular\", \"REST APIs\", \"MySQL\", \"MongoDB\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 5,\\n    \"companies\": [{\"name\": \"Mindtree\", \"tenure\": 4, \"role\": \"Full Stack Developer\"}, {\"name\": \"Accenture\", \"tenure\": 2, \"role\": \"Software Engineer\"}],\\n    \"certifications\": [\"Oracle Certified Java Programmer\", \"AWS Developer Associate\"],\\n    \"education\": \"B.Tech \u2013 Computer Science, JNTU Hyderabad, 2017\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Full Stack Developer with 5 years of experience in building scalable web applications using Java, Spring Boot, Angular, and React.\"\\n  },\\n  {\\n    \"name\": \"Ankita Das\",\\n    \"skills\": [\"SQL\", \"Power BI\", \"Python\", \"Excel\", \"Alteryx\", \"ETL\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 3,\\n    \"companies\": [{\"name\": \"TCS\", \"tenure\": 2, \"role\": \"Data Analyst\"}, {\"name\": \"Infosys\", \"tenure\": 2, \"role\": \"Associate Data Analyst\"}],\\n    \"certifications\": [\"Microsoft Power BI Data Analyst Associate\"],\\n    \"education\": \"B.Sc. Statistics, Calcutta University, 2019\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Data Analyst with 3 years of experience in SQL, Power BI, and Python for data visualization and insights.\"\\n  },\\n  {\\n    \"name\": \"Vikram Singh\",\\n    \"skills\": [\"Python\", \"Django\", \"Flask\", \"REST APIs\", \"PostgreSQL\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 2,\\n    \"companies\": [{\"name\": \"Infosys\", \"tenure\": 1, \"role\": \"Software Engineer\"}, {\"name\": \"Wipro\", \"tenure\": 1, \"role\": \"Trainee Engineer\"}],\\n    \"certifications\": [\"Python Developer Certification\"],\\n    \"education\": \"B.Tech \u2013 Computer Science, SRM University, 2022\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"Software Engineer with 2 years of experience in Python, Django, and REST APIs.\"\\n  },\\n  {\\n    \"name\": \"Deepa Iyer\",\\n    \"skills\": [\"Linux\", \"Windows Server\", \"VMware\", \"Active Directory\", \"Shell Scripting\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 8,\\n    \"companies\": [{\"name\": \"IBM\", \"tenure\": 5, \"role\": \"System Administrator\"}, {\"name\": \"HCL\", \"tenure\": 4, \"role\": \"IT Support Engineer\"}],\\n    \"certifications\": [\"Red Hat Certified Engineer (RHCE)\", \"Microsoft Certified: Windows Server\"],\\n    \"education\": \"B.Sc. Computer Science, Delhi University, 2014\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"System Administrator with 8 years of experience in Linux, Windows Server, and VMware environments.\"\\n  },\\n  {\\n    \"name\": \"Neha Gupta\",\\n    \"skills\": [\"Python\", \"TensorFlow\", \"Keras\", \"NLP\", \"Scikit-learn\", \"Pandas\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 4,\\n    \"companies\": [{\"name\": \"Accenture\", \"tenure\": 3, \"role\": \"AI Engineer\"}, {\"name\": \"Tech Mahindra\", \"tenure\": 2, \"role\": \"ML Engineer\"}],\\n    \"certifications\": [\"TensorFlow Developer Certificate\", \"AWS Machine Learning Specialty\"],\\n    \"education\": \"M.Tech \u2013 Artificial Intelligence, IIT Hyderabad, 2019\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"AI/ML Engineer with 4 years of experience in NLP, deep learning, and predictive modeling.\"\\n  },\\n  {\\n    \"name\": \"Amit Khanna\",\\n    \"skills\": [\"Project Management\", \"Agile\", \"Scrum\", \"ITIL\", \"Risk Management\"],\\n    \"projects\": [\"Enterprise Application Modernization \u2013 migrated legacy systems to cloud platforms ensuring high availability and scalability\", \"Automation & Optimization \u2013 developed scripts/tools to automate manual tasks, improving efficiency and reducing errors\"],\\n    \"years_experience\": 11,\\n    \"companies\": [{\"name\": \"Capgemini\", \"tenure\": 7, \"role\": \"IT Project Manager\"}, {\"name\": \"Infosys\", \"tenure\": 3, \"role\": \"Associate Project Manager\"}, {\"name\": \"Wipro\", \"tenure\": 4, \"role\": \"Senior Software Engineer\"}],\\n    \"certifications\": [\"PMP \u2013 Project Management Professional\", \"ITIL Foundation\"],\\n    \"education\": \"MBA \u2013 Information Systems, IIM Bangalore, 2010\",\\n    \"location\": \"\",\\n    \"email\": \"\",\\n    \"phone\": \"\",\\n    \"summary\": \"IT Project Manager with 11 years of experience in managing enterprise IT projects, Agile delivery, and stakeholder management.\"\\n  }\\n]\\n```'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Modern bold sales resume.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1506,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Modern hospitality resume (1).docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1965,
+        "parsed": true,
+        "quality_score": 0.9,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Modern nursing cover letter.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 871,
+        "parsed": true,
+        "quality_score": 0.6,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Modern web developer resume.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 1759,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"Graham Barnes\",\\n  \"skills\": [\\n    \"HTML\",\\n    \"CSS\",\\n    \"JavaScript\",\\n    \"Responsive Web Design\",\\n    \"SEO\",\\n    \"CMS\",\\n    \"Full-stack Development\",\\n    \"Front-end Development\",\\n    \"Web Performance Optimization\",\\n    \"Cross-functional Collaboration\"\\n  ],\\n  \"projects\": [\\n    \"Developed and maintained responsive, user-friendly, and visually appealing websites\",\\n    \"Designed and implemented custom CMS solutions to meet clients\\' unique requirements\"\\n  ],\\n  \"years_experience\": 4,\\n  \"companies\": [\\n    {\\n      \"name\": \"Proseware, Inc.\",\\n      \"tenure\": 2,\\n      \"role\": \"Front-end web developer\"\\n    },\\n    {\\n      \"name\": \"Adantum Corporation\",\\n      \"tenure\": 2,\\n      \"role\": \"Full-stack web developer\"\\n    }\\n  ],\\n  \"certifications\": [],\\n  \"education\": \"BS in Computer Science\",\\n  \"location\": \"Denver, CO\",\\n  \"email\": \"Graham@EXAMPLE.COM\",\\n  \"phone\": \"303.555.0123\",\\n  \"summary\": \"Front-end and Full-stack Web Developer with 4 years of experience building responsive, user-friendly, and visually appealing websites and scalable web applications. Proven ability to collaborate with cross-functional teams, optimize performance, and deliver custom CMS solutions that increase efficiency and engagement.\"\\n}\\n```'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Neha_Gupta_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1074,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Playful business resume (1).docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 1489,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '```json\\n{\\n  \"name\": \"Dian Nugraha\",\\n  \"skills\": [\\n    \"office management\",\\n    \"administrative support\",\\n    \"policy development\",\\n    \"cost reduction\",\\n    \"team supervision\",\\n    \"business correspondence\",\\n    \"presentation delivery\",\\n    \"performance management\"\\n  ],\\n  \"projects\": [\\n    \"Developed and implemented office policies and procedures to improve office efficiency and reduce costs\"\\n  ],\\n  \"years_experience\": 5,\\n  \"companies\": [\\n    {\\n      \"name\": \"Northwind Traders\",\\n      \"tenure\": 1,\\n      \"role\": \"Office Manager\"\\n    },\\n    {\\n      \"name\": \"Wide World Importers\",\\n      \"tenure\": 10,\\n      \"role\": \"Administrative Assistant\"\\n    },\\n    {\\n      \"name\": \"Olson Harris, Ltd.\",\\n      \"tenure\": 11,\\n      \"role\": \"Office Intern\"\\n    }\\n  ],\\n  \"certifications\": [],\\n  \"education\": \"Bachelor of Science in Business Administration, Bellows College, Berkeley, CA\",\\n  \"location\": \"Berkeley, CA\",\\n  \"email\": \"dian@example.com\",\\n  \"phone\": \"808.555.0118\",\\n  \"summary\": \"Office Manager with 5 years of experience in managing administrative tasks, seeking a challenging position to leverage organizational, communication, and leadership skills to streamline office operations and support business growth.\"\\n}\\n```'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Playful business resume.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1489,
+        "parsed": true,
+        "quality_score": 0.9,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Priya_Nair_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1214,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Project management resume.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 4518,
+        "parsed": true,
+        "quality_score": 0.9,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Rahul_Sharma_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1933,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Rohit_Verma_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1184,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Simple UIUX designer resume.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1755,
+        "parsed": true,
+        "quality_score": 0.9,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Sneha_Reddy_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1184,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Social media marketing resume.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 2014,
+        "parsed": true,
+        "quality_score": 0.9,
+        "vector_stored": true
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Stylish teaching cover letter.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 891,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'I can see this is a cover letter for an Elementary School Teacher position, but I need the actual CV/resume content to extract the structured candidate information. The letter mentions that Tonnie Thomsen is an \"experienced educator\" but doesn\\'t provide specific details about:\\n\\n- Years of experience\\n- Educational background\\n- Specific teaching skills\\n- Previous teaching positions\\n- Certifications\\n- Projects or achievements\\n\\nCould you please provide Tonnie Thomsen\\'s CV or resume so I can extract the structured candidate information?'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Swiss design resume.docx",
+        "status": "parse_failed",
+        "method": "docx2txt",
+        "char_count": 3815,
+        "error": "Error code: 400 - {'error': {'message': \"Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': 'I\u2019ll extract the structured data from the r\u00e9sum\u00e9 you provided.  \\n(Wherever the template shows \u201c20XX\u201d I have left the year as-is; simply replace with the correct digits when you know them.)\\n\\n```json\\n{\\n  \"name\": \"Chanchal Sharma\",\\n  \"email\": \"chanchals@example.com\",\\n  \"phone\": \"(718) 555-0100\",\\n  \"location\": \"City, State 98052\",\\n  \"summary\": \"Detail-oriented Office Manager with 5+ years\u2019 experience streamlining daily operations, coordinating cross-functional teams, and implementing process improvements that cut costs and boost efficiency. Seeking to leverage proven project-management, data-analysis, and communication skills to keep the office running smoothly and support company growth.\",\\n  \"years_experience\": 5,\\n  \"education\": \"A.S. H.R. Management \u2013 Glennwood University\",\\n  \"skills\": [\\n    \"Data analysis\",\\n    \"Project management\",\\n    \"Communication\",\\n    \"Organization\",\\n    \"Problem solving\"\\n  ],\\n  \"companies\": [\\n    {\\n      \"name\": \"The Phone Company\",\\n      \"role\": \"Office Manager\",\\n      \"tenure\": 3\\n    },\\n    {\\n      \"name\": \"Nod Publishing\",\\n      \"role\": \"Office Manager\",\\n      \"tenure\": 1\\n    },\\n    {\\n      \"name\": \"Southridge Video\",\\n      \"role\": \"Office Manager\",\\n      \"tenure\": 1\\n    }\\n  ],\\n  \"projects\": [\\n    \"Reorganized supply-chain workflow, reducing monthly office-supply spend by 18%.\",\\n    \"Led migration to cloud-based filing system; cut document-retrieval time 40%.\",\\n    \"Coordinated quarterly all-hands meetings for 150+ employees, managing vendor contracts and logistics under budget.\",\\n    \"Implemented new expense-reporting procedure that shortened approval cycle from 5 days to 2.\",\\n    \"Developed Excel dashboard to track key office KPIs, enabling data-driven decisions.\"\\n  ],\\n  \"certifications\": []\\n}\\n```'}}"
+      },
+      {
+        "file_path": "D:\\cv_rag_system\\cv\\Vikram_Singh_CV.docx",
+        "status": "success",
+        "method": "docx2txt",
+        "char_count": 1005,
+        "parsed": true,
+        "quality_score": 0.8,
+        "vector_stored": true
+      }
+    ]
+  },
+  "recommendations": []
+}
